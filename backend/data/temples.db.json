@@ -1,0 +1,1049 @@
+{
+  "deities": [
+    {
+      "id": "shiva",
+      "name": "Lord Shiva",
+      "category": "Shaivism",
+      "description": "The Supreme Being in Shaivism, associated with meditation, destruction of evil, and cosmic dance."
+    },
+    {
+      "id": "vishnu",
+      "name": "Lord Vishnu",
+      "category": "Vaishnavism",
+      "description": "The Preserver of the universe, worshipped across India in various avatars such as Krishna, Rama, and Balaji."
+    },
+    {
+      "id": "shakti",
+      "name": "Goddess Shakti / Durga",
+      "category": "Shaktism",
+      "description": "The divine feminine energy representing cosmic power, protection, and transformation."
+    },
+    {
+      "id": "ganesha",
+      "name": "Lord Ganesha",
+      "category": "Ganapatya",
+      "description": "The remover of obstacles, deity of wisdom, beginnings, and prosperity."
+    },
+    {
+      "id": "surya",
+      "name": "Lord Surya",
+      "category": "Saura",
+      "description": "The Sun God, representing radiant light, life energy, and cosmic order."
+    },
+    {
+      "id": "sai-baba",
+      "name": "Shirdi Sai Baba",
+      "category": "Spiritual Master",
+      "description": "Revered saint and spiritual master who taught devotion, unity, and selfless service."
+    }
+  ],
+  "circuits": [
+    {
+      "id": "12-jyotirlingas",
+      "slug": "12-jyotirlingas",
+      "name": "12 Jyotirlingas of Shiva",
+      "tagline": "The 12 sacred shrines of radiant light representing Lord Shiva across India",
+      "description": "The 12 Jyotirlingas are among the most revered holy sites in Hinduism. Visiting all 12 is believed to bestow spiritual liberation (Moksha).",
+      "states_covered": [
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "Gujarat",
+        "Maharashtra",
+        "Madhya Pradesh",
+        "Tamil Nadu",
+        "Himachal Pradesh"
+      ],
+      "recommended_duration_days": 14,
+      "temple_ids": [
+        "kashi-vishwanath",
+        "kedarnath",
+        "somnath",
+        "mahakaleshwar",
+        "ramanathaswamy",
+        "baijnath"
+      ]
+    },
+    {
+      "id": "char-dham",
+      "slug": "char-dham",
+      "name": "Maha Char Dham Circuit",
+      "tagline": "The four cardinal pilgrimage sites defining the geographic and spiritual bounds of India",
+      "description": "Established by Adi Shankaracharya, the Maha Char Dham comprises Badrinath (North), Dwarka (West), Puri (East), and Rameswaram (South).",
+      "states_covered": [
+        "Uttarakhand",
+        "Gujarat",
+        "Odisha",
+        "Tamil Nadu"
+      ],
+      "recommended_duration_days": 18,
+      "temple_ids": [
+        "badrinath",
+        "jagannath-puri",
+        "ramanathaswamy",
+        "dwarkadhish"
+      ]
+    },
+    {
+      "id": "chota-char-dham",
+      "slug": "chota-char-dham",
+      "name": "Himalayan Chota Char Dham",
+      "tagline": "Sacred high-altitude pilgrimage in the Garhwal Himalayas of Uttarakhand",
+      "description": "Comprising Yamunotri, Gangotri, Kedarnath, and Badrinath nestled in the majestic Garhwal Himalayan peaks.",
+      "states_covered": [
+        "Uttarakhand"
+      ],
+      "recommended_duration_days": 10,
+      "temple_ids": [
+        "kedarnath",
+        "badrinath"
+      ]
+    },
+    {
+      "id": "unesco-heritage",
+      "slug": "unesco-heritage",
+      "name": "Architectural Heritage Marvels",
+      "tagline": "Ancient stone wonders and World Heritage temple architecture",
+      "description": "Explore the height of ancient Indian architecture, marble carvings, and Dravidian & Kalinga stone craftsmanship.",
+      "states_covered": [
+        "Tamil Nadu",
+        "Odisha",
+        "Delhi",
+        "Punjab",
+        "Rajasthan",
+        "Karnataka",
+        "West Bengal",
+        "Bihar"
+      ],
+      "recommended_duration_days": 10,
+      "temple_ids": [
+        "brihadisvara",
+        "meenakshi-amman",
+        "konark-sun-temple",
+        "golden-temple",
+        "akshardham-delhi",
+        "chamundeshwari",
+        "dilwara-temples",
+        "dakshineswar",
+        "mahabodhi"
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": "kashi-vishwanath",
+      "slug": "kashi-vishwanath",
+      "name": "Kashi Vishwanath Temple",
+      "state": "Uttar Pradesh",
+      "city": "Varanasi",
+      "address": "Lahori Tola, Varanasi, Uttar Pradesh 221001",
+      "latitude": 25.3109,
+      "longitude": 83.0107,
+      "deity_id": "shiva",
+      "deity_name": "Lord Shiva (Vishwanathar)",
+      "architecture_style": "Nagara Style with Gold Spires",
+      "history_background": "Situated on the holy western bank of river Ganga, Kashi Vishwanath is one of the 12 Jyotirlingas. Mentioned in the Skanda Purana, the present structure was constructed by Maharani Ahilyabai Holkar of Indore in 1780. Maharaja Ranjit Singh donated 1 tonne of pure gold to crown its spires.",
+      "significance": "Kashi is considered the cosmic center of the universe in Hindu theology. It is believed that a person who breathes their last here attains Moksha directly from Lord Shiva.",
+      "cover_image": "https://tse2.mm.bing.net/th/id/OIP.icCeoQirPfB8ItM2KON6EAHaE8?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse2.mm.bing.net/th/id/OIP.icCeoQirPfB8ItM2KON6EAHaE8?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "12 Jyotirlingas"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "03:00 AM",
+        "closing_time": "11:00 PM",
+        "entry_fee": "Free General Entry / ₹300 VIP Sugam Darshan",
+        "aarti_timings": [
+          {
+            "name": "Mangala Aarti",
+            "time": "03:00 AM - 04:00 AM"
+          },
+          {
+            "name": "Bhoga Aarti",
+            "time": "11:15 AM - 12:20 PM"
+          },
+          {
+            "name": "Sapta Rishi Aarti",
+            "time": "07:00 PM - 08:15 PM"
+          }
+        ],
+        "dress_code": "Traditional Indian attire recommended. Leather belts, wallets, and shoes are strictly prohibited inside.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Mahashivratri",
+          "months": "February - March",
+          "description": "Lakhs of devotees visit for night-long prayers and grand shobha yatra procession."
+        },
+        {
+          "name": "Dev Deepawali",
+          "months": "November (Kartik Purnima)",
+          "description": "The ghats of Varanasi light up with over a million oil lamps."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Varanasi Junction (BSB) - 4.5 km",
+        "nearest_airport": "Lal Bahadur Shastri International Airport (VNS) - 25 km",
+        "nearest_bus_stand": "Varanasi Central Bus Station - 4 km",
+        "accommodation_info": "Guest houses and dharamshalas along Dashashwamedh Ghat.",
+        "annadanam_food_info": "Free Mahaprasad served daily at Kashi Vishwanath Dham Annakshetra.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      },
+      "updated_at": "2026-08-11T16:01:45.228Z"
+    },
+    {
+      "id": "tirupati-balaji",
+      "slug": "tirupati-balaji",
+      "name": "Tirumala Venkateswara Temple",
+      "state": "Andhra Pradesh",
+      "city": "Tirupati",
+      "address": "Tirumala, Tirupati, Andhra Pradesh 517504",
+      "latitude": 13.6833,
+      "longitude": 79.3472,
+      "deity_id": "vishnu",
+      "deity_name": "Lord Venkateswara (Balaji)",
+      "architecture_style": "Dravidian Style with Ananda Nilayam Golden Dome",
+      "history_background": "Perched on Venkatadri hill, one of the seven peaks of Seshachalam Hill Ranges, Tirumala is often called Kaliyuga Vaikuntam. Built over centuries with patronage from Chola, Hoysala, and Vijayanagara emperors, King Krishna Deva Raya personally donated gold and jewels to gild the Ananda Nilayam dome.",
+      "significance": "Most visited religious center in the world. Famous for Tirupati Laddu Prasadam (GI tagged).",
+      "cover_image": "https://tse2.mm.bing.net/th/id/OIP.IW2ybF3N43EpUj0hZDKEsAHaE8?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse2.mm.bing.net/th/id/OIP.IW2ybF3N43EpUj0hZDKEsAHaE8?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "South Indian Pilgrimage"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "02:30 AM",
+        "closing_time": "01:30 AM (Next day)",
+        "entry_fee": "Free Sarvadarsanam / ₹300 Special Entry Darshan",
+        "aarti_timings": [
+          {
+            "name": "Suprabhatam",
+            "time": "03:00 AM - 03:30 AM"
+          },
+          {
+            "name": "Thomala Seva",
+            "time": "03:30 AM - 04:00 AM"
+          }
+        ],
+        "dress_code": "Strict traditional dress code: Dhoti/Pancha for men, Saree/Churidar for women.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Srivari Brahmotsavam",
+          "months": "September - October",
+          "description": "9-day celestial festival featuring Garuda Vahanam and Rathotsavam."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Tirupati Main Railway Station (TPTY) - 22 km",
+        "nearest_airport": "Tirupati Airport (TIR) - 38 km",
+        "nearest_bus_stand": "Tirupati Central Bus Station - 20 km",
+        "accommodation_info": "TTD guest houses and paid cottages available online.",
+        "annadanam_food_info": "Tarigonda Vengamamba Annaprasadam serves free hot meals to over 100,000 devotees daily.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      },
+      "updated_at": "2026-08-11T15:53:00.968Z"
+    },
+    {
+      "id": "kedarnath",
+      "slug": "kedarnath",
+      "name": "Kedarnath Dham Temple",
+      "state": "Uttarakhand",
+      "city": "Kedarnath (Rudraprayag)",
+      "address": "Kedarnath, Rudraprayag District, Uttarakhand 246445",
+      "latitude": 30.7352,
+      "longitude": 79.0669,
+      "deity_id": "shiva",
+      "deity_name": "Lord Shiva (Kedar Nath)",
+      "architecture_style": "Traditional Himalayan Stone Masonry",
+      "history_background": "Situated at an altitude of 3,583 meters near Mandakini river glacier, Kedarnath is one of the 12 Jyotirlingas and part of Chota Char Dham. Resurrected by Adi Shankaracharya in the 8th century.",
+      "significance": "Highest among the 12 Jyotirlingas. Open 6 months a year (May to November).",
+      "cover_image": "https://www.bontravelindia.com/wp-content/uploads/2021/09/Kedarnath-Mandir.jpg",
+      "gallery_images": [
+        "https://www.bontravelindia.com/wp-content/uploads/2021/09/Kedarnath-Mandir.jpg"
+      ],
+      "circuit_tags": [
+        "12 Jyotirlingas",
+        "Himalayan Chota Char Dham"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "04:00 AM",
+        "closing_time": "09:00 PM",
+        "entry_fee": "Free entry (Biometric Registration compulsory)",
+        "aarti_timings": [
+          {
+            "name": "Maha Abhishek Aarti",
+            "time": "04:00 AM - 07:00 AM"
+          },
+          {
+            "name": "Evening Sandhya Aarti",
+            "time": "06:30 PM - 07:30 PM"
+          }
+        ],
+        "dress_code": "Heavy thermal woolens, waterproof jacket, sturdy trekking shoes required.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Kapat Opening Ceremony",
+          "months": "May (Akshaya Tritiya)",
+          "description": "Deity brought up from Ukhimath winter seat with Vedic chants."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Rishikesh Railway Station - 216 km (plus 16 km trek)",
+        "nearest_airport": "Jolly Grant Airport Dehradun (DED) - 238 km",
+        "nearest_bus_stand": "Sonprayag / Gaurikund Bus Stop - 16 km trek",
+        "accommodation_info": "GMVN tents, cottages, and basic guest houses at Kedarnath base.",
+        "annadanam_food_info": "Bhandara community kitchens provide free hot khichdi along trek route.",
+        "wheelchair_accessible": false,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "badrinath",
+      "slug": "badrinath",
+      "name": "Badrinath Temple",
+      "state": "Uttarakhand",
+      "city": "Badrinath (Chamoli)",
+      "address": "Badrinath, Chamoli District, Uttarakhand 246422",
+      "latitude": 30.7433,
+      "longitude": 79.4938,
+      "deity_id": "vishnu",
+      "deity_name": "Lord Badri Narayan (Vishnu)",
+      "architecture_style": "Traditional Himalayan Wooden Garbhagriha & Colorful Facade",
+      "history_background": "Nestled between Nar and Narayana mountain ranges along the Alaknanda River, Badrinath is a core pillar of both Maha Char Dham and Himalayan Chota Char Dham.",
+      "significance": "Mentioned in Bhagavata Purana as the place where Vishnu performed penance under the Badri tree.",
+      "cover_image": "https://tse1.mm.bing.net/th/id/OIP.u6uvR9RFsP7U3pJLO5Fv2AHaEh?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse1.mm.bing.net/th/id/OIP.u6uvR9RFsP7U3pJLO5Fv2AHaEh?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "Maha Char Dham Circuit",
+        "Himalayan Chota Char Dham"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "04:30 AM",
+        "closing_time": "09:00 PM",
+        "entry_fee": "Free general entry",
+        "aarti_timings": [
+          {
+            "name": "Maha Abhishek Seva",
+            "time": "04:30 AM - 06:30 AM"
+          }
+        ],
+        "dress_code": "Modest traditional winter attire.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Mata Murti Mela",
+          "months": "September",
+          "description": "Celebrates descent of river Ganga upon mother earth."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Rishikesh Railway Station - 295 km",
+        "nearest_airport": "Jolly Grant Airport Dehradun (DED) - 317 km",
+        "nearest_bus_stand": "Badrinath Bus Stand - 1 km",
+        "accommodation_info": "GMVN Tourist Rest Houses and ashrams in town.",
+        "annadanam_food_info": "Tapt Kund area ashrams serve free prasad meals.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "golden-temple",
+      "slug": "golden-temple",
+      "name": "Harmandir Sahib (Golden Temple)",
+      "state": "Punjab",
+      "city": "Amritsar",
+      "address": "Golden Temple Road, Amritsar, Punjab 143006",
+      "latitude": 31.62,
+      "longitude": 74.8765,
+      "deity_id": "shiva",
+      "deity_name": "Guru Granth Sahib",
+      "architecture_style": "Sikh Architecture with Pure Gold Leaf Plating",
+      "history_background": "Designed by Guru Arjan Dev in 1581. Maharaja Ranjit Singh overlaid the sanctuary with 750 kg of pure gold foil in 1830.",
+      "significance": "The holiest Gurdwara and spiritual center of Sikhism. Home to Guru Ram Das Langar serving over 100,000 free hot meals daily.",
+      "cover_image": "https://tse4.mm.bing.net/th/id/OIP.UPnfgrIDZI6JmFDkhBjjBQHaEf?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse4.mm.bing.net/th/id/OIP.UPnfgrIDZI6JmFDkhBjjBQHaEf?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "Architectural Heritage Marvels"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "03:00 AM",
+        "closing_time": "11:00 PM",
+        "entry_fee": "Free entry for all human beings",
+        "aarti_timings": [
+          {
+            "name": "Prakash Ceremony",
+            "time": "03:00 AM"
+          },
+          {
+            "name": "Rehras Sahib Evening Prayer",
+            "time": "06:30 PM"
+          }
+        ],
+        "dress_code": "Head covering mandatory. Shoes deposited at Jora Ghar and feet washed.",
+        "photography_allowed": true
+      },
+      "festivals": [
+        {
+          "name": "Vaisakhi",
+          "months": "April",
+          "description": "Celebrates the establishment of Khalsa Panth."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Amritsar Junction (ASR) - 2 km",
+        "nearest_airport": "Sri Guru Ram Dass Jee International Airport (ATQ) - 13 km",
+        "nearest_bus_stand": "Amritsar Bus Stand - 2 km",
+        "accommodation_info": "Free Sarai lodging buildings for pilgrims.",
+        "annadanam_food_info": "Guru Ram Das Langar operates 24/7 serving free vegetarian meals.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "meenakshi-amman",
+      "slug": "meenakshi-amman",
+      "name": "Meenakshi Sundareswarar Temple",
+      "state": "Tamil Nadu",
+      "city": "Madurai",
+      "address": "Madurai Main, Madurai, Tamil Nadu 625001",
+      "latitude": 9.9195,
+      "longitude": 78.1193,
+      "deity_id": "shakti",
+      "deity_name": "Goddess Meenakshi & Sundareswarar (Shiva)",
+      "architecture_style": "Dravidian Style with 14 Towering Gopurams",
+      "history_background": "Situated on Vaigai River banks, Madurai Meenakshi is the pinnacle of South Indian Dravidian architecture with 14 gopuram towers.",
+      "significance": "Goddess Meenakshi is worshipped as the primary deity before her consort Lord Sundareswarar.",
+      "cover_image": "https://media.patheos.com/~/media/patheos-images/images/sacred-spaces/bulk/86-meenakshi-amman-temple-01_credit-shutterstock.jpg",
+      "gallery_images": [
+        "https://media.patheos.com/~/media/patheos-images/images/sacred-spaces/bulk/86-meenakshi-amman-temple-01_credit-shutterstock.jpg"
+      ],
+      "circuit_tags": [
+        "Architectural Heritage Marvels",
+        "South Indian Pilgrimage"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "05:00 AM",
+        "closing_time": "10:00 PM",
+        "entry_fee": "Free General Entry / ₹50 Quick Darshan",
+        "aarti_timings": [
+          {
+            "name": "Thiruvanandal Puja",
+            "time": "05:00 AM"
+          }
+        ],
+        "dress_code": "Strict traditional attire required.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Chithirai Thiruvizha",
+          "months": "April - May",
+          "description": "Celestial wedding celebration of Goddess Meenakshi."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Madurai Junction (MDU) - 2 km",
+        "nearest_airport": "Madurai Airport (IXM) - 10 km",
+        "nearest_bus_stand": "Periyar Bus Stand - 1.5 km",
+        "accommodation_info": "Hotels near East Gopuram.",
+        "annadanam_food_info": "Free Annadanam served daily inside temple dining hall.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "jagannath-puri",
+      "slug": "jagannath-puri",
+      "name": "Shree Jagannath Temple",
+      "state": "Odisha",
+      "city": "Puri",
+      "address": "Grand Road, Puri, Odisha 752001",
+      "latitude": 19.8135,
+      "longitude": 85.8312,
+      "deity_id": "vishnu",
+      "deity_name": "Lord Jagannath, Balabhadra & Subhadra",
+      "architecture_style": "Kalinga Architecture Style with 214-ft Curvilinear Shikhara",
+      "history_background": "Built in 12th century by King Anantavarman Chodaganga Deva. Famous for wooden idols carved from sacred Neem logs.",
+      "significance": "Key shrine of Maha Char Dham circuit. Famous for Mahaprasad cooked in 7 earthen pots.",
+      "cover_image": "https://tse3.mm.bing.net/th/id/OIP.rajzFtT_OpE7Yjem9BKh8wHaE7?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse3.mm.bing.net/th/id/OIP.rajzFtT_OpE7Yjem9BKh8wHaE7?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "Maha Char Dham Circuit"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "05:30 AM",
+        "closing_time": "11:00 PM",
+        "entry_fee": "Free entry through Singhadwara",
+        "aarti_timings": [
+          {
+            "name": "Mangala Aarti",
+            "time": "05:30 AM"
+          }
+        ],
+        "dress_code": "Traditional Indian attire required.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Rath Yatra",
+          "months": "June - July",
+          "description": "Chariot festival pulling wooden chariots along Grand Road."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Puri Railway Station (PURI) - 3 km",
+        "nearest_airport": "Bhubaneswar Biju Patnaik Airport (BBI) - 60 km",
+        "nearest_bus_stand": "Puri Bus Stand - 2.5 km",
+        "accommodation_info": "OTDC Panthanivas & seaside resorts.",
+        "annadanam_food_info": "Ananda Bazar inside premises serves 56 Bhog Mahaprasad.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "vaishno-devi",
+      "slug": "vaishno-devi",
+      "name": "Mata Vaishno Devi Temple",
+      "state": "Jammu and Kashmir",
+      "city": "Katra (Reasi)",
+      "address": "Bhavan, Katra, Jammu and Kashmir 182301",
+      "latitude": 33.0308,
+      "longitude": 74.949,
+      "deity_id": "shakti",
+      "deity_name": "Goddess Vaishno Devi",
+      "architecture_style": "Natural Holy Cave Sanctum at 5,200 ft Altitude",
+      "history_background": "Situated in Trikuta Mountains, Mata Vaishno Devi Shrine houses three natural rock Pindies.",
+      "significance": "Receives over 8 million pilgrims annually climbing 12 km trek from Katra.",
+      "cover_image": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2021/03/vaishnodevi-1616475118.jpg",
+      "gallery_images": [
+        "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2021/03/vaishnodevi-1616475118.jpg"
+      ],
+      "circuit_tags": [
+        "Shakti Peetha Pilgrimage"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "05:00 AM",
+        "closing_time": "10:00 PM",
+        "entry_fee": "Free Yatra RFID Slip mandatory",
+        "aarti_timings": [
+          {
+            "name": "Morning Atka Aarti",
+            "time": "06:00 AM"
+          }
+        ],
+        "dress_code": "Modest thermal woolens for trek.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Navratri Yatra",
+          "months": "March-April & Sept-Oct",
+          "description": "9 days of continuous celestial chanting at Bhavan."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Shri Mata Vaishno Devi Katra Station (SVDK) - 13 km",
+        "nearest_airport": "Jammu Airport (IXJ) - 50 km",
+        "nearest_bus_stand": "Katra Bus Stand - 12 km trek",
+        "accommodation_info": "Shrine Board Niharika Complex rooms.",
+        "annadanam_food_info": "Free Shrine Board Bhojanalayas along trek route.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "dwarkadhish",
+      "slug": "dwarkadhish",
+      "name": "Dwarkadhish Temple (Jagat Mandir)",
+      "state": "Gujarat",
+      "city": "Dwarka",
+      "address": "Dwarka, Gujarat 361335",
+      "latitude": 22.2376,
+      "longitude": 68.9674,
+      "deity_id": "vishnu",
+      "deity_name": "Lord Krishna (Dwarkadhish)",
+      "architecture_style": "Chalukya Style 5-Storey Stone Temple",
+      "history_background": "Situated at Gomti River estuary, 5-storey spire reaches 78 meters high flying a 52-yard flag.",
+      "significance": "Core Western pillar of Maha Char Dham circuit.",
+      "cover_image": "https://www.tusktravel.com/blog/wp-content/uploads/2019/12/Dwarkadhish-Temple-in-Dwarka.jpg",
+      "gallery_images": [
+        "https://www.tusktravel.com/blog/wp-content/uploads/2019/12/Dwarkadhish-Temple-in-Dwarka.jpg"
+      ],
+      "circuit_tags": [
+        "Maha Char Dham Circuit"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "06:30 AM",
+        "closing_time": "09:30 PM",
+        "entry_fee": "Free general entry",
+        "aarti_timings": [
+          {
+            "name": "Mangala Aarti",
+            "time": "06:30 AM"
+          }
+        ],
+        "dress_code": "Decent traditional attire.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Janmashtami",
+          "months": "August - September",
+          "description": "Midnight birth celebration of Lord Krishna."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Dwarka Railway Station (DWK) - 2 km",
+        "nearest_airport": "Jamnagar Airport (JGA) - 137 km",
+        "nearest_bus_stand": "Dwarka Bus Stand - 1.5 km",
+        "accommodation_info": "Hotels along Gomti Ghat.",
+        "annadanam_food_info": "Mahaprasad hall serves Gujarati Thali.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "shirdi-sai-baba",
+      "slug": "shirdi-sai-baba",
+      "name": "Shirdi Sai Baba Samadhi Mandir",
+      "state": "Maharashtra",
+      "city": "Shirdi (Ahmednagar)",
+      "address": "Shirdi, Rahata, Maharashtra 423109",
+      "latitude": 19.7667,
+      "longitude": 74.4764,
+      "deity_id": "sai-baba",
+      "deity_name": "Shirdi Sai Baba",
+      "architecture_style": "Marble Samadhi Complex with White Marble Statue",
+      "history_background": "Built over sacred Samadhi resting place of Saint Sai Baba housing life-size white marble idol.",
+      "significance": "Universal beacon of faith serving over 80,000 free meals daily.",
+      "cover_image": "https://im.whatshot.in/img/2019/Jul/shirdi-temple-cropped-1564134643.jpg",
+      "gallery_images": [
+        "https://im.whatshot.in/img/2019/Jul/shirdi-temple-cropped-1564134643.jpg"
+      ],
+      "circuit_tags": [
+        "Spiritual Landmarks"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "04:00 AM",
+        "closing_time": "11:00 PM",
+        "entry_fee": "Free General Line / ₹200 VIP Pass",
+        "aarti_timings": [
+          {
+            "name": "Kakad Aarti",
+            "time": "04:30 AM"
+          }
+        ],
+        "dress_code": "Casual or traditional clothing.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Ram Navami",
+          "months": "April",
+          "description": "3-day festival with Palkhi procession."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Sainagar Shirdi Station (SNSI) - 3 km",
+        "nearest_airport": "Shirdi Airport (SAG) - 14 km",
+        "nearest_bus_stand": "Shirdi Bus Stand - 1 km",
+        "accommodation_info": "Sai Sansthan Bhakta Niwas guest houses.",
+        "annadanam_food_info": "Sai Prasadalaya is Asia's largest solar eco kitchen.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "akshardham-delhi",
+      "slug": "akshardham-delhi",
+      "name": "Swaminarayan Akshardham Temple",
+      "state": "Delhi",
+      "city": "New Delhi",
+      "address": "NH 24, Akshardham Setu, New Delhi 110092",
+      "latitude": 28.6127,
+      "longitude": 77.2773,
+      "deity_id": "vishnu",
+      "deity_name": "Bhagwan Swaminarayan",
+      "architecture_style": "Pink Sandstone & White Marble Hand-Carved Monument",
+      "history_background": "Opened in 2005, built from Rajasthani pink sandstone without structural steel support containing 234 carved pillars.",
+      "significance": "Guinness World Record Largest Comprehensive Hindu Temple Complex.",
+      "cover_image": "https://i.redd.it/20iuno1sah421.jpg",
+      "gallery_images": [
+        "https://i.redd.it/20iuno1sah421.jpg"
+      ],
+      "circuit_tags": [
+        "Architectural Heritage Marvels"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "10:00 AM",
+        "closing_time": "08:00 PM (Closed Mondays)",
+        "entry_fee": "Free Complex Entry",
+        "aarti_timings": [
+          {
+            "name": "Musical Water Show",
+            "time": "07:15 PM"
+          }
+        ],
+        "dress_code": "Upper wear must cover shoulders & navel. Lower wear below knees.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Diwali Annakut",
+          "months": "November",
+          "description": "Display of 1,000+ vegetarian food offerings."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "New Delhi Railway Station (NDLS) - 9 km",
+        "nearest_airport": "Indira Gandhi Airport (DEL) - 21 km",
+        "nearest_bus_stand": "Akshardham Metro Station - 0.5 km",
+        "accommodation_info": "Hotels across Central Delhi.",
+        "annadanam_food_info": "Premvati Food Court serves pure vegetarian food.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "sabarimala",
+      "slug": "sabarimala",
+      "name": "Sabarimala Sree Dharma Sastha Temple",
+      "state": "Kerala",
+      "city": "Pathanamthitta",
+      "address": "Sabarimala, Pathanamthitta District, Kerala 689711",
+      "latitude": 9.4342,
+      "longitude": 77.0805,
+      "deity_id": "vishnu",
+      "deity_name": "Lord Ayyappan",
+      "architecture_style": "Traditional Kerala Temple Architecture with 18 Sacred Gold Steps",
+      "history_background": "Situated in Periyar Tiger Reserve forest, pilgrims observe 41 days of Vratham before ascending 18 gold steps.",
+      "significance": "Receives over 15 to 20 million devotees during Mandalam-Makaravilakku season.",
+      "cover_image": "https://static2.tripoto.com/media/filter/nl/img/15546/TripDocument/1457280826_sabarimala_temple_750x750.jpg",
+      "gallery_images": [
+        "https://static2.tripoto.com/media/filter/nl/img/15546/TripDocument/1457280826_sabarimala_temple_750x750.jpg"
+      ],
+      "circuit_tags": [
+        "South Indian Pilgrimage"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "03:00 AM",
+        "closing_time": "11:00 PM",
+        "entry_fee": "Free Virtual Queue Coupon mandatory",
+        "aarti_timings": [
+          {
+            "name": "Nirmalya Darshanam",
+            "time": "03:00 AM"
+          }
+        ],
+        "dress_code": "Black, Blue, or Saffron clothes with Irumudi bag.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Makaravilakku",
+          "months": "January 14",
+          "description": "Witnessing Makara Jyothi star atop Ponnambalamedu hill peak."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Chengannur Station (CNGR) - 90 km",
+        "nearest_airport": "Cochin Airport (COK) - 160 km",
+        "nearest_bus_stand": "Pamba Bus Stand - 5 km trek",
+        "accommodation_info": "Devaswom Board pilgrim rooms.",
+        "annadanam_food_info": "Free 24h Annadanam served at Sannidhanam.",
+        "wheelchair_accessible": false,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "chamundeshwari",
+      "slug": "chamundeshwari",
+      "name": "Chamundeshwari Temple",
+      "state": "Karnataka",
+      "city": "Mysore",
+      "address": "Chamundi Hill, Mysore, Karnataka 570010",
+      "latitude": 12.2753,
+      "longitude": 76.6706,
+      "deity_id": "shakti",
+      "deity_name": "Goddess Chamundeshwari (Durga)",
+      "architecture_style": "Dravidian Style 7-Tier Gopuram Tower",
+      "history_background": "Perched atop Chamundi Hills at 3,300 ft, built in 12th century by Hoysala rulers and embellished by Wodeyar Kings of Mysore.",
+      "significance": "One of 18 Maha Shakti Peethas where Goddess defeated demon Mahishasura. Focal point of Mysore Dasara.",
+      "cover_image": "https://i.pinimg.com/originals/d2/4c/a8/d24ca84bbd00be4ceab89e55b7ea98cd.jpg",
+      "gallery_images": [
+        "https://i.pinimg.com/originals/d2/4c/a8/d24ca84bbd00be4ceab89e55b7ea98cd.jpg"
+      ],
+      "circuit_tags": [
+        "Shakti Peetha Pilgrimage",
+        "Architectural Heritage Marvels"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "07:30 AM",
+        "closing_time": "09:00 PM",
+        "entry_fee": "Free General Entry / ₹100 Special Darshan Pass",
+        "aarti_timings": [
+          {
+            "name": "Morning Abhisheka",
+            "time": "07:30 AM - 09:00 AM"
+          }
+        ],
+        "dress_code": "Traditional Indian attire recommended.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Mysore Dasara",
+          "months": "October",
+          "description": "10-day royal celebration carrying golden howdah procession."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Mysore Junction (MYS) - 13 km",
+        "nearest_airport": "Mysore Airport (MYQ) - 15 km",
+        "nearest_bus_stand": "Mysore City Bus Stand - 12 km",
+        "accommodation_info": "Hotels in Mysore city base.",
+        "annadanam_food_info": "Free Dasoha meals served daily to devotees.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "dilwara-temples",
+      "slug": "dilwara-temples",
+      "name": "Dilwara Jain Temples",
+      "state": "Rajasthan",
+      "city": "Mount Abu",
+      "address": "Delwara, Mount Abu, Rajasthan 307501",
+      "latitude": 24.6027,
+      "longitude": 72.7225,
+      "deity_id": "surya",
+      "deity_name": "Lord Adinath & Tirthankaras",
+      "architecture_style": "Maru-Gurjara Pure White Marble Carvings",
+      "history_background": "Built between 11th and 13th centuries by Vastupala-Tejapala. Famous for intricate marble ceilings depicted like lace.",
+      "significance": "Masterpiece of marble stone architecture in Rajasthan.",
+      "cover_image": "https://tse4.mm.bing.net/th/id/OIP.noG4r-sBBHzNnG2Lq8BNlQHaE8?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse4.mm.bing.net/th/id/OIP.noG4r-sBBHzNnG2Lq8BNlQHaE8?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "Architectural Heritage Marvels"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "06:00 AM",
+        "closing_time": "06:00 PM (Devotees 6 AM - 12 PM, Tourists 12 PM - 6 PM)",
+        "entry_fee": "Free entry",
+        "aarti_timings": [
+          {
+            "name": "Morning Puja",
+            "time": "06:00 AM"
+          }
+        ],
+        "dress_code": "Strict traditional modest attire.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Mahavir Jayanti",
+          "months": "April",
+          "description": "Grand birth celebration of Lord Mahavira."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Abu Road Railway Station (ABR) - 28 km",
+        "nearest_airport": "Udaipur Maharana Pratap Airport (UDR) - 175 km",
+        "nearest_bus_stand": "Mount Abu Bus Stand - 2.5 km",
+        "accommodation_info": "Resorts and dharamshalas in Mount Abu.",
+        "annadanam_food_info": "Bhojanalayas serve pure Jain vegetarian food.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "kamakhya",
+      "slug": "kamakhya",
+      "name": "Kamakhya Temple",
+      "state": "Assam",
+      "city": "Guwahati",
+      "address": "Nilachal Hill, Guwahati, Assam 781010",
+      "latitude": 26.1661,
+      "longitude": 91.7058,
+      "deity_id": "shakti",
+      "deity_name": "Goddess Kamakhya",
+      "architecture_style": "Nilachal Style Hybrid Dome Architecture",
+      "history_background": "Situated on Nilachal Hill in Guwahati, Kamakhya is the oldest and most venerated of the 51 Shakti Peethas. Rebuilt in 1565 by King Naranarayana of Koch dynasty.",
+      "significance": "Sacred center of Tantric Shaktism worship celebrating divine womanhood.",
+      "cover_image": "https://tse1.mm.bing.net/th/id/OIP.a0vOC4R8smLbBsVnDeB3gAHaE8?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse1.mm.bing.net/th/id/OIP.a0vOC4R8smLbBsVnDeB3gAHaE8?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "Shakti Peetha Pilgrimage"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "05:30 AM",
+        "closing_time": "10:00 PM",
+        "entry_fee": "Free General Entry / ₹501 VIP Pass",
+        "aarti_timings": [
+          {
+            "name": "Morning Snana & Puja",
+            "time": "05:30 AM"
+          }
+        ],
+        "dress_code": "Traditional attire required.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Ambubachi Mela",
+          "months": "June",
+          "description": "4-day festival drawing lakhs of Tantric sadhus from across India."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Kamakhya Railway Station (KYQ) - 3 km",
+        "nearest_airport": "Guwahati Lokpriya Gopinath Bordoloi Airport (GAU) - 20 km",
+        "nearest_bus_stand": "Guwahati Bus Depot - 6 km",
+        "accommodation_info": "Guest houses on Nilachal hill.",
+        "annadanam_food_info": "Free Bhog Mahaprasad distributed daily.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "dakshineswar",
+      "slug": "dakshineswar",
+      "name": "Dakshineswar Kali Temple",
+      "state": "West Bengal",
+      "city": "Kolkata",
+      "address": "Dakshineswar, Kolkata, West Bengal 700076",
+      "latitude": 22.6548,
+      "longitude": 88.3577,
+      "deity_id": "shakti",
+      "deity_name": "Goddess Bhavatarini (Kali)",
+      "architecture_style": "Navaratna 9-Spired Bengal Temple Architecture",
+      "history_background": "Founded in 1855 by Rani Rashmoni on Hooghly river banks. Associated intimately with Saint Ramakrishna Paramahamsa who served as head priest here.",
+      "significance": "Major pilgrimage hub in Eastern India associated with Swami Vivekananda's spiritual guru.",
+      "cover_image": "https://tse1.mm.bing.net/th/id/OIP.FKmUDfOezs4SsbEZMALshAHaEK?r=0&pid=Api&P=0&h=180",
+      "gallery_images": [
+        "https://tse1.mm.bing.net/th/id/OIP.FKmUDfOezs4SsbEZMALshAHaEK?r=0&pid=Api&P=0&h=180"
+      ],
+      "circuit_tags": [
+        "Shakti Peetha Pilgrimage",
+        "Architectural Heritage Marvels"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "06:00 AM",
+        "closing_time": "09:00 PM",
+        "entry_fee": "Free entry",
+        "aarti_timings": [
+          {
+            "name": "Sandhya Aarti",
+            "time": "06:30 PM"
+          }
+        ],
+        "dress_code": "Modest clothing.",
+        "photography_allowed": false
+      },
+      "festivals": [
+        {
+          "name": "Kali Puja",
+          "months": "October - November",
+          "description": "Night-long grand worship of Goddess Kali."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Dakshineswar Railway Station - 1 km",
+        "nearest_airport": "Netaji Subhash Chandra Bose Airport Kolkata (CCU) - 12 km",
+        "nearest_bus_stand": "Dakshineswar Bus Terminal - 0.5 km",
+        "accommodation_info": "Guest rooms near temple ghats.",
+        "annadanam_food_info": "Bhog coupons available for temple cooked prasad.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    },
+    {
+      "id": "mahabodhi",
+      "slug": "mahabodhi",
+      "name": "Mahabodhi Temple Complex",
+      "state": "Bihar",
+      "city": "Bodh Gaya",
+      "address": "Bodh Gaya, Bihar 824231",
+      "latitude": 24.696,
+      "longitude": 84.9914,
+      "deity_id": "vishnu",
+      "deity_name": "Lord Buddha (9th Vishnu Avatar)",
+      "architecture_style": "Classical Brick Pyramid Tower (UNESCO World Heritage Site)",
+      "history_background": "Built on the location where Lord Buddha attained supreme Enlightenment (Bodhi) under the sacred Bodhi Tree in 588 BCE. The main brick spire rises to 55 meters.",
+      "significance": "UNESCO World Heritage Site and holiest Buddhist & Hindu pilgrimage shrine.",
+      "cover_image": "https://static.vecteezy.com/system/resources/previews/009/588/162/large_2x/mahabodhi-temple-bodh-gaya-india-free-photo.jpg",
+      "gallery_images": [
+        "https://static.vecteezy.com/system/resources/previews/009/588/162/large_2x/mahabodhi-temple-bodh-gaya-india-free-photo.jpg"
+      ],
+      "circuit_tags": [
+        "Architectural Heritage Marvels"
+      ],
+      "status": "PUBLISHED",
+      "darshan_info": {
+        "opening_time": "05:00 AM",
+        "closing_time": "09:00 PM",
+        "entry_fee": "Free entry",
+        "aarti_timings": [
+          {
+            "name": "Morning Chanting",
+            "time": "05:30 AM"
+          }
+        ],
+        "dress_code": "Respectful silent prayer attire.",
+        "photography_allowed": true
+      },
+      "festivals": [
+        {
+          "name": "Buddha Purnima",
+          "months": "May",
+          "description": "Grand international celebration under the sacred Bodhi Tree."
+        }
+      ],
+      "facilities": {
+        "nearest_railway": "Gaya Junction (GAYA) - 16 km",
+        "nearest_airport": "Gaya International Airport (GAY) - 10 km",
+        "nearest_bus_stand": "Bodh Gaya Bus Stand - 1 km",
+        "accommodation_info": "Monasteries and international guest houses.",
+        "annadanam_food_info": "Monastery kitchens serve free vegetarian meals.",
+        "wheelchair_accessible": true,
+        "parking_available": true
+      }
+    }
+  ]
+}
