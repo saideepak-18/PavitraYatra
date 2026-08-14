@@ -1,20 +1,20 @@
-# 🛕 PavitraYatra - India Temple Heritage & Pilgrimage Portal
+#  PavitraYatra - India Temple Heritage & Pilgrimage Portal
 
 **PavitraYatra** is a web portal designed for discovering, exploring, and planning journeys to sacred temples and pilgrimage circuits across India. It features detailed temple information, interactive route exploration, divine circuit guides, and administrative management capabilities.
 
 ---
 
-## ✨ Features
+## Features
 
-- **🛕 Temple Heritage Explorer**: Search and filter temples by state, deity, architectural style, historical era, and popularity.
-- **🗺️ Interactive Pilgrimage Circuits**: Explore curated spiritual circuits (e.g., Char Dham, Jyotirlinga Yatra, Shakti Peethas, Chola Temples) complete with day-wise itineraries, route maps, and travel tips.
-- **📍 Interactive Maps**: Visual mapping of sacred locations across India.
-- **🔐 Admin Management Portal**: Secure administrative portal to add, update, manage, and monitor temple data and spiritual circuits.
-- **⚡ Real-time Data Sync**: Instant updates with no-cache API headers ensuring real-time portal updates.
+- ** Temple Heritage Explorer**: Search and filter temples by state, deity, architectural style, historical era, and popularity.
+- ** Interactive Pilgrimage Circuits**: Explore curated spiritual circuits (e.g., Char Dham, Jyotirlinga Yatra, Shakti Peethas, Chola Temples) complete with day-wise itineraries, route maps, and travel tips.
+- ** Interactive Maps**: Visual mapping of sacred locations across India.
+- ** Admin Management Portal**: Secure administrative portal to add, update, manage, and monitor temple data and spiritual circuits.
+- ** Real-time Data Sync**: Instant updates with no-cache API headers ensuring real-time portal updates.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 - **Framework**: React (Vite)
@@ -29,7 +29,7 @@
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 PavitraYatra/
@@ -58,7 +58,7 @@ PavitraYatra/
 
 ---
 
-## 🚀 Getting Started & Local Setup
+##  Getting Started & Local Setup
 
 ### Prerequisites
 - **Node.js** (v18.x or higher)
@@ -91,7 +91,7 @@ The React Vite development server will start at: `http://localhost:5173` (or the
 
 ---
 
-## 🔌 API Endpoints Summary
+##  API Endpoints Summary
 
 | Method | Endpoint | Description |
 | :--- | :--- | :--- |
@@ -107,7 +107,7 @@ The React Vite development server will start at: `http://localhost:5173` (or the
 
 ---
 
-## ☁️ Deployment
+##  Deployment
 
 This project is configured for seamless deployment on **Vercel** via `vercel.json`:
 - **Backend API**: Deployed as Node.js serverless function (`/api/*` routes)
@@ -115,6 +115,6 @@ This project is configured for seamless deployment on **Vercel** via `vercel.jso
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
